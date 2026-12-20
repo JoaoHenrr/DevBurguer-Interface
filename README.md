@@ -19,13 +19,13 @@ Aplicação de delivery de hambúrguer com cardápio online, carrinho, pagamento
 <!-- Layout sugerido: 1 imagem grande + 2 menores lado a lado -->
  
 <p align="center">
-  <img src="./devburguer-interface/src/img/telaLoginDevBurguer.png" alt="Tela inicial" width="48%">
-  <img src="./devburguer-interface/src/img/telaHome.png" alt="Tela home" width="48%">
+  <img src="./src/img/telaLoginDevBurguer.png" alt="Tela inicial" width="48%">
+  <img src="./src/img/telaHome.png" alt="Tela home" width="48%">
 </p>
  
 <p align="center">
-  <img src="./devburguer-interface/src/img/telaCardapio.png" alt="Tela inicial" width="48%">
-  <img src="./devburguer-interface/src/img/telaAdmin.png" alt="Tela home" width="48%">
+  <img src="./src/img/telaCardapio.png" alt="Tela inicial" width="48%">
+  <img src="./src/img/telaAdmin.png" alt="Tela home" width="48%">
 </p>
  
 Tela inicial /  Home  /  Cardápio  /  Painel de Admin

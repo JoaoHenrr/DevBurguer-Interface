@@ -73,7 +73,7 @@ export function Register() {
                 </Title>
                 <Form onSubmit={handleSubmit(onSubmit)}>
                     <InputContainer>
-                        <label>Name</label>
+                        <label>Nome</label>
                         <input type="text" {...register('name')} />
                         <p>{errors?.name?.message}</p>
                     </InputContainer>
